@@ -17,7 +17,7 @@ export default function About() {
 
         <div className="max-w-2xl space-y-4 font-body text-base md:text-lg text-espresso-700 dark:text-cream-300 leading-relaxed">
           <p>
-            I&rsquo;m Rosemary Boahemaa Dwamena, a BTech ICT student and student developer, who enjoys turning ideas into useful digital products. I&rsquo;m currently
+            I&rsquo;m Rosemary Boahemaah Dwamena, a BTech ICT student and student developer, who enjoys turning ideas into useful digital products. I&rsquo;m currently
             growing my skills across software development, open source, and technology
             communities while working on projects that solve real problems.
           </p>
