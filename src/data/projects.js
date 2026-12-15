@@ -13,7 +13,7 @@ export const projects = [
       'Modelling complex academic data relationships: courses, students, departments, and timetables, in a way that stays performant under real usage. Building a clean interface that lecturers and administrators both find intuitive.',
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'React Router', 'React Query', 'Supabase'],
     category: 'Web Apps',
-    liveUrl: 'https://acadex-ktu.vercel.app',
+    liveUrl: 'https://acadexktu.vercel.app',
     githubUrl: null,
     image: '/assets/images/acadex.png',
     status: 'Live',
@@ -29,8 +29,8 @@ export const projects = [
     challenge:
       'Balancing a professional community with the energy of a student-led group. Designing for clarity, ensuring visitors immediately understand what RoreDevs does and how to get involved.',
     tech: ['React', 'Tailwind CSS','JavaScript', 'React Router', 'Vite'],
-    category: 'Web Apps',
-    liveUrl: 'https://www.novutech.tech/',
+    category: 'Community',
+    liveUrl: 'https://www.roredevs.tech/',
     githubUrl: null,
     image: null,
     status: 'Live',
@@ -55,22 +55,38 @@ export const projects = [
   },
   {
     id: 4,
-    title: 'Seemul',
+    title: 'Seemul Mobile App',
     description:
       'An online platform where students exchange skills directly, removing financial barriers to learning.',
     longDescription:
       'A peer-to-peer skill exchange platform that removes financial barriers by enabling students to trade their expertise with each other. One student teaches coding; another teaches design — no money involved.',
     challenge:
       'Building a matching system that connects skill supply with demand and designing trust mechanisms — peer reviews and ratings — that encourage quality participation.',
-    tech: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'Supabase Auth'],
-    category: 'Community',
-    liveUrl: null,
+    tech: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'Supabase Auth', 'Swift'],
+    category: 'Productivity',
+    liveUrl: 'https://seemul-website.vercel.app/dashboard',
     githubUrl: null,
     image: null,
-    status: 'In Development',
-    featured: false,
+    status: 'Available on iOS via Testflight',
+    featured: true,
   },
-  
+  {
+    id: 5,
+    title: 'Seemul Website',
+    description:
+      'An online platform where students exchange skills directly, removing financial barriers to learning.',
+    longDescription:
+      'A peer-to-peer skill exchange platform that removes financial barriers by enabling students to trade their expertise with each other. One student teaches coding; another teaches design — no money involved.',
+    challenge:
+      'Building a matching system that connects skill supply with demand and designing trust mechanisms — peer reviews and ratings — that encourage quality participation.',
+    tech: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'Supabase Auth', 'Swift'],
+    category: 'Web Apps',
+    liveUrl: 'https://testflight.apple.com/join/AWxbuAmv',
+    githubUrl: null,
+    image: null,
+    status: 'Live',
+    featured: true,
+  },
 ]
 
 export const categories = ['All', 'Web Apps', 'Education', 'Productivity', 'Community']
